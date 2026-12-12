@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="200" viewBox="0 0 1400 200" role="img" aria-label="Earlier work">
+  <rect width="1400" height="200" rx="22" fill="#07080d" stroke="#1c2430" stroke-width="1"/>
+  <text x="56" y="64" fill="#9aa4b2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="3">EARLIER</text>
+  <text x="56" y="112" fill="#f4f1ea" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28">Deepfake checks that leave an evidence bundle.</text>
+  <text x="56" y="156" fill="#f4f1ea" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28">A scan cleaner that never touches a content pixel.</text>
+</svg>

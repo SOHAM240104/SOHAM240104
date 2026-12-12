@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="290" viewBox="0 0 1400 290" role="img" aria-label="Saksham">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07080d"/>
+      <stop offset="0.55" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#071018"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="50%" r="38%">
+      <stop offset="0" stop-color="#f5c16c" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#07080d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1400" height="290" rx="22" fill="url(#bg)"/>
+  <rect width="1400" height="290" rx="22" fill="url(#glow)"/>
+  <rect width="5" height="290" fill="#7ee0ff"/>
+  
+    <text x="56" y="78" fill="#7ee0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="3">02   WHATSAPP</text>
+    <text x="52" y="138" fill="#f4f1ea" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700">Saksham</text>
+    <text x="56" y="196" fill="#c5cdd6" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="26">For older adults. Device help and scam checks</text>
+    <text x="56" y="234" fill="#c5cdd6" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="26">live in separate knowledge bases.</text>
+    
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#9aa4b2">
+      <circle cx="1088" cy="132" r="34" fill="none" stroke="#f5c16c" stroke-width="1.6">
+        <animate attributeName="r" values="26;42;26" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.95;0.25;0.95" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1088" cy="132" r="8" fill="#f5c16c">
+        <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1088" y="196" text-anchor="middle" fill="#f5c16c">device</text>
+
+      <circle cx="1248" cy="132" r="34" fill="none" stroke="#7ee0ff" stroke-width="1.6">
+        <animate attributeName="r" values="40;24;40" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.25;0.95;0.25" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1248" cy="132" r="8" fill="#7ee0ff">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1248" y="196" text-anchor="middle" fill="#7ee0ff">scam</text>
+    </g>
+    
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="290" viewBox="0 0 1400 290" role="img" aria-label="AI interviewer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07080d"/>
+      <stop offset="0.55" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#071018"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="50%" r="38%">
+      <stop offset="0" stop-color="#f5c16c" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#07080d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1400" height="290" rx="22" fill="url(#bg)"/>
+  <rect width="1400" height="290" rx="22" fill="url(#glow)"/>
+  <rect width="5" height="290" fill="#f5c16c"/>
+  
+    <text x="56" y="78" fill="#f5c16c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="3">03   MEET  /  ZOOM</text>
+    <text x="52" y="138" fill="#f4f1ea" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700">AI interviewer</text>
+    <text x="56" y="196" fill="#c5cdd6" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="26">Send it into the call. It opens the room</text>
+    <text x="56" y="234" fill="#c5cdd6" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="26">and stays on the discussion guide.</text>
+    
+        <rect x="1000" y="182" width="14" height="28" rx="4" fill="#7ee0ff" fill-opacity="0.9">
+          <animate attributeName="height" values="28;70;48;28" dur="1.3s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="182;140;162;182" dur="1.3s" repeatCount="indefinite"/>
+        </rect>
+
+        <rect x="1030" y="158" width="14" height="52" rx="4" fill="#7ee0ff" fill-opacity="0.9">
+          <animate attributeName="height" values="52;44;64;52" dur="1.45s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="158;166;146;158" dur="1.45s" repeatCount="indefinite"/>
+        </rect>
+
+        <rect x="1060" y="174" width="14" height="36" rx="4" fill="#7ee0ff" fill-opacity="0.9">
+          <animate attributeName="height" values="36;80;34;36" dur="1.6s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="174;130;176;174" dur="1.6s" repeatCount="indefinite"/>
+        </rect>
+
+        <rect x="1090" y="140" width="14" height="70" rx="4" fill="#7ee0ff" fill-opacity="0.9">
+          <animate attributeName="height" values="70;48;58;70" dur="1.75s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="140;162;152;140" dur="1.75s" repeatCount="indefinite"/>
+        </rect>
+
+        <rect x="1120" y="166" width="14" height="44" rx="4" fill="#7ee0ff" fill-opacity="0.9">
+          <animate attributeName="height" values="44;64;40;44" dur="1.3s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="166;146;170;166" dur="1.3s" repeatCount="indefinite"/>
+        </rect>
+
+        <rect x="1150" y="130" width="14" height="80" rx="4" fill="#7ee0ff" fill-opacity="0.9">
+          <animate attributeName="height" values="80;34;28;80" dur="1.45s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="130;176;182;130" dur="1.45s" repeatCount="indefinite"/>
+        </rect>
+
+        <rect x="1180" y="162" width="14" height="48" rx="4" fill="#7ee0ff" fill-opacity="0.9">
+          <animate attributeName="height" values="48;58;52;48" dur="1.6s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="162;152;158;162" dur="1.6s" repeatCount="indefinite"/>
+        </rect>
+
+        <rect x="1210" y="146" width="14" height="64" rx="4" fill="#7ee0ff" fill-opacity="0.9">
+          <animate attributeName="height" values="64;40;36;64" dur="1.75s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="146;170;174;146" dur="1.75s" repeatCount="indefinite"/>
+        </rect>
+
+        <rect x="1240" y="176" width="14" height="34" rx="4" fill="#7ee0ff" fill-opacity="0.9">
+          <animate attributeName="height" values="34;28;70;34" dur="1.3s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="176;182;140;176" dur="1.3s" repeatCount="indefinite"/>
+        </rect>
+
+        <rect x="1270" y="152" width="14" height="58" rx="4" fill="#7ee0ff" fill-opacity="0.9">
+          <animate attributeName="height" values="58;52;44;58" dur="1.45s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="152;158;166;152" dur="1.45s" repeatCount="indefinite"/>
+        </rect>
+
+        <rect x="1300" y="170" width="14" height="40" rx="4" fill="#7ee0ff" fill-opacity="0.9">
+          <animate attributeName="height" values="40;36;80;40" dur="1.6s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="170;174;130;170" dur="1.6s" repeatCount="indefinite"/>
+        </rect>
+</svg>
