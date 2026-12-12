@@ -31,8 +31,6 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake-gold.gif?color_snake=#f5c16c&color_dots=#07080d,#1a2230,#3d2f14,#9a7328,#f5c16c&color_background=#07080d
-            dist/github-contribution-grid-snake-blue.gif?color_snake=#7ee0ff&color_dots=#07080d,#1f3a5f,#2f6fed,#58a6ff,#79c0ff&color_background=#07080d
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#f5c16c
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

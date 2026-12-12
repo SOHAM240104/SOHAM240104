@@ -40,21 +40,11 @@
 
 <br/>
 
-<img width="100%" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/commit-activity.svg" alt="Animated commit activity (self-hosted, refreshes daily)"/>
+<img width="100%" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/commit-activity.svg" alt="Weekly commits (refreshed daily)"/>
 
 <br/>
 
-<img width="100%" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/contributions-heatmap.svg" alt="Animated contribution heatmap"/>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/github-contribution-grid-snake-gold.gif"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/github-contribution-grid-snake-dark.svg"/>
-  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/github-contribution-grid-snake-gold.gif"/>
-</picture>
-
-<img width="100%" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/github-contribution-grid-snake-blue.gif" alt="Contribution snake, cyan accent"/>
+<img width="100%" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/github-contribution-grid-snake-gold.gif" alt="Contribution snake"/>
 
 <br/>
 
