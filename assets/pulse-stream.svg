@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-hidden="true">
+  <rect width="1200" height="56" fill="#07080d"/>
+  <line x1="0" y1="28" x2="1200" y2="28" stroke="#1f2a3a" stroke-width="1"/>
+  <circle cx="120" cy="28" r="3" fill="#f5c16c"><animate attributeName="cx" from="0" to="1200" dur="9s" repeatCount="indefinite"/></circle>
+  <circle cx="360" cy="28" r="2" fill="#7ee0ff"><animate attributeName="cx" from="0" to="1200" dur="12s" begin="1s" repeatCount="indefinite"/></circle>
+  <circle cx="720" cy="28" r="2.5" fill="#f5c16c" opacity="0.85"><animate attributeName="cx" from="0" to="1200" dur="7s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="980" cy="28" r="2" fill="#7ee0ff"><animate attributeName="cx" from="0" to="1200" dur="10s" begin="2s" repeatCount="indefinite"/></circle>
+</svg>

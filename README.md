@@ -4,11 +4,15 @@
 
 <img src="assets/intro.svg" width="100%" alt="I build the part of an AI product that has to stay honest with a person."/>
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=700&color=F5C16C&center=true&vCenter=true&width=760&height=36&lines=shipping+production+agents;probabilistic+forecasts+with+bands;systems+you+can+audit)](https://github.com/SOHAM240104)
+
 <br/>
 
 <img src="https://skillicons.dev/icons?i=py,ts,fastapi,django,postgres,docker,pytorch,opencv&theme=dark&perline=8" alt="Python, TypeScript, FastAPI, Django, PostgreSQL, Docker, PyTorch, OpenCV"/>
 
 <br/>
+
+<img src="assets/pulse-stream.svg" width="100%" alt=""/>
 
 <img src="assets/panel-energy.svg" width="100%" alt="01 Energy copilot. Hourly IEX bands and fifteen-year VPPA paths."/>
 
@@ -28,27 +32,36 @@
 
 <br/>
 
+<img src="assets/pulse-stream.svg" width="100%" alt=""/>
+
 <img src="assets/record.svg" width="100%" alt="The record"/>
 
-<img height="165" src="https://github-readme-stats.shion.dev/api?username=SOHAM240104&show_icons=true&theme=dark&hide_border=true&hide_rank=true&include_all_commits=true&count_private=true&bg_color=07080d&title_color=F5C16C&icon_color=F5C16C&text_color=C9D1D9" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=SOHAM240104&layout=compact&theme=dark&hide_border=true&langs_count=6&bg_color=07080d&title_color=7EE0FF&text_color=C9D1D9" alt="Top languages"/>
+<img width="100%" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/stats-live.svg" alt="Live GitHub stats (refreshed daily)"/>
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SOHAM240104&bg_color=07080d&color=F5C16C&line=F5C16C&point=7EE0FF&area=true&area_color=F5C16C&hide_border=true&custom_title=commit%20activity" alt="Commit activity"/>
+<img width="100%" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/commit-activity.svg" alt="Animated commit activity (self-hosted, refreshes daily)"/>
+
+<br/>
+
+<img width="100%" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/contributions-heatmap.svg" alt="Animated contribution heatmap"/>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/github-contribution-grid-snake-blue.gif"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/github-contribution-grid-snake.gif"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/github-contribution-grid-snake-blue.gif"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/github-contribution-grid-snake-gold.gif"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/github-contribution-grid-snake-dark.svg"/>
+  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/github-contribution-grid-snake-gold.gif"/>
 </picture>
+
+<img width="100%" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/github-contribution-grid-snake-blue.gif" alt="Contribution snake, cyan accent"/>
 
 <br/>
 
 <img src="assets/footer.svg" width="100%" alt="If it has to be right in front of a person, I want to build it."/>
 
 <a href="https://www.linkedin.com/in/j-soham-panda-971b8724b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<sub>Activity graphs and stats on this page are generated from GitHub data in Actions, not third-party hosts.</sub>
 
 </div>
