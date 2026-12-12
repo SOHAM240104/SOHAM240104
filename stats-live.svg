@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Live GitHub stats">
+  <rect width="1200" height="200" rx="20" fill="#07080d"/>
+  <text x="56" y="48" fill="#f5c16c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="4">LIVE SIGNAL</text>
+  
+  <g>
+    <rect x="56" y="70" width="250" height="100" rx="16" fill="#0d1117" stroke="#1f2a3a" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3.0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="76" y="104" fill="#9aa4b2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">CONTRIBUTIONS</text>
+    <text x="76" y="148" fill="#f5c16c" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="700">551</text>
+  </g>
+  <g>
+    <rect x="341" y="70" width="250" height="100" rx="16" fill="#0d1117" stroke="#1f2a3a" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="361" y="104" fill="#9aa4b2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">STREAK</text>
+    <text x="361" y="148" fill="#7ee0ff" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="700">0d</text>
+  </g>
+  <g>
+    <rect x="626" y="70" width="250" height="100" rx="16" fill="#0d1117" stroke="#1f2a3a" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="646" y="104" fill="#9aa4b2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">PUBLIC REPOS</text>
+    <text x="646" y="148" fill="#f4f1ea" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="700">34</text>
+  </g>
+  <g>
+    <rect x="911" y="70" width="250" height="100" rx="16" fill="#0d1117" stroke="#1f2a3a" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="931" y="104" fill="#9aa4b2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">FOLLOWERS</text>
+    <text x="931" y="148" fill="#9aa4b2" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="700">0</text>
+  </g>
+</svg>
