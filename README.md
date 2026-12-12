@@ -34,13 +34,11 @@
 
 <img src="assets/pulse-stream.svg" width="100%" alt=""/>
 
-<img src="assets/record.svg" width="100%" alt="The record"/>
+<img src="assets/record.svg" width="100%" alt="Public activity"/>
 
-<img width="100%" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/stats-live.svg" alt="Live GitHub stats (refreshed daily)"/>
+<img src="assets/scope.svg" width="100%" alt="Most production work is in private org repos"/>
 
-<br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/commit-activity.svg" alt="Weekly commits (refreshed daily)"/>
+<img width="100%" src="https://raw.githubusercontent.com/SOHAM240104/SOHAM240104/output/commit-activity.svg" alt="Weekly commits on public GitHub"/>
 
 <br/>
 
@@ -51,7 +49,5 @@
 <img src="assets/footer.svg" width="100%" alt="If it has to be right in front of a person, I want to build it."/>
 
 <a href="https://www.linkedin.com/in/j-soham-panda-971b8724b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-
-<sub>Activity graphs and stats on this page are generated from GitHub data in Actions, not third-party hosts.</sub>
 
 </div>

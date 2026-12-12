@@ -116,9 +116,9 @@ def svg_activity(values: list[int], total: int) -> str:
   </defs>
   <rect width="{W}" height="{H}" rx="20" fill="url(#bg)"/>
   <rect width="6" height="{H}" fill="{GOLD}"/>
-  <text x="56" y="52" fill="{GOLD}" font-family="{MONO}" font-size="16" letter-spacing="4">COMMIT ACTIVITY</text>
-  <text x="56" y="92" fill="{TEXT}" font-family="{FONT}" font-size="28" font-weight="650">Last {len(values)} weeks</text>
-  <text x="56" y="124" fill="{MUTED}" font-family="{MONO}" font-size="16">{total} contributions this year · refreshed daily</text>
+  <text x="56" y="52" fill="{GOLD}" font-family="{MONO}" font-size="16" letter-spacing="4">SHIPPING RHYTHM</text>
+  <text x="56" y="92" fill="{TEXT}" font-family="{FONT}" font-size="28" font-weight="650">Last {len(values)} weeks on GitHub</text>
+  <text x="56" y="124" fill="{MUTED}" font-family="{MONO}" font-size="16">{total} public contributions this year · private work not counted here</text>
   <g opacity="0.35">
     {"".join(f'<line x1="{x0}" y1="{y0 - i * (gh // 4)}" x2="{x0 + gw}" y2="{y0 - i * (gh // 4)}" stroke="#ffffff" stroke-opacity="0.12"/>' for i in range(1, 5))}
   </g>
@@ -143,34 +143,8 @@ def svg_activity(values: list[int], total: int) -> str:
 </svg>'''
 
 
-def svg_stats_strip(total: int, repos: int, followers: int) -> str:
-    W, H = 1200, 200
-    cards = [
-        ("CONTRIBUTIONS", str(total), GOLD),
-        ("PUBLIC REPOS", str(repos), CYAN),
-        ("FOLLOWERS", str(followers), TEXT),
-    ]
-    blocks = []
-    for i, (label, val, color) in enumerate(cards):
-        x = 56 + i * 380
-        blocks.append(f'''
-  <g>
-    <rect x="{x}" y="70" width="340" height="100" rx="16" fill="#0d1117" stroke="#1f2a3a" stroke-width="1">
-      <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="{3 + i * 0.4}s" repeatCount="indefinite"/>
-    </rect>
-    <text x="{x + 20}" y="104" fill="{MUTED}" font-family="{MONO}" font-size="13" letter-spacing="2">{label}</text>
-    <text x="{x + 20}" y="148" fill="{color}" font-family="{FONT}" font-size="38" font-weight="700">{val}</text>
-  </g>''')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Live GitHub stats">
-  <rect width="{W}" height="{H}" rx="20" fill="{BG}"/>
-  <text x="56" y="48" fill="{GOLD}" font-family="{MONO}" font-size="16" letter-spacing="4">LIVE SIGNAL</text>
-  {"".join(blocks)}
-</svg>'''
-
-
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
-    user = api_get(f"/users/{USERNAME}")
     g = graphql(
         """
         query($login: String!) {
@@ -190,10 +164,6 @@ def main() -> None:
     generated_at = datetime.now(UTC).strftime("%Y-%m-%d %H:%M UTC")
 
     (OUT / "commit-activity.svg").write_text(svg_activity(series, total), encoding="utf-8")
-    (OUT / "stats-live.svg").write_text(
-        svg_stats_strip(total, int(user["public_repos"]), int(user["followers"])),
-        encoding="utf-8",
-    )
     (OUT / "generated-at.txt").write_text(generated_at, encoding="utf-8")
     print("wrote graphics to", OUT.resolve(), "at", generated_at)
 
