@@ -13,18 +13,18 @@
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="plot"><rect x="64" y="80" width="1080" height="220" rx="8"/></clipPath>
-    <path id="actLine" d="M 64.0 288.0 L 107.2 235.6 L 150.4 278.5 L 193.6 169.0 L 236.8 88.0 L 280.0 202.3 L 323.2 288.0 L 366.4 283.2 L 409.6 249.9 L 452.8 197.5 L 496.0 240.4 L 539.2 221.3 L 582.4 269.0 L 625.6 140.4 L 668.8 235.6 L 712.0 221.3 L 755.2 235.6 L 798.4 259.4 L 841.6 288.0 L 884.8 259.4 L 928.0 188.0 L 971.2 288.0 L 1014.4 202.3 L 1057.6 240.4 L 1100.8 254.7 L 1144.0 278.5" pathLength="100"/>
+    <path id="actLine" d="M 64.0 288.0 L 107.2 238.0 L 150.4 278.9 L 193.6 156.2 L 236.8 88.0 L 280.0 233.5 L 323.2 288.0 L 366.4 283.5 L 409.6 219.8 L 452.8 233.5 L 496.0 233.5 L 539.2 215.3 L 582.4 288.0 L 625.6 147.1 L 668.8 201.6 L 712.0 260.7 L 755.2 210.7 L 798.4 288.0 L 841.6 288.0 L 884.8 219.8 L 928.0 233.5 L 971.2 288.0 L 1014.4 206.2 L 1057.6 242.5 L 1100.8 256.2 L 1144.0 260.7" pathLength="100"/>
   </defs>
   <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
   <rect width="6" height="360" fill="#f5c16c"/>
   <text x="56" y="52" fill="#f5c16c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="4">SHIPPING RHYTHM</text>
   <text x="56" y="92" fill="#f4f1ea" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="650">Last 26 weeks on GitHub</text>
-  <text x="56" y="124" fill="#9aa4b2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">567 public contributions this year · private work not counted here</text>
+  <text x="56" y="124" fill="#9aa4b2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">571 public contributions this year · private work not counted here</text>
   <g opacity="0.35">
     <line x1="64" y1="245" x2="1144" y2="245" stroke="#ffffff" stroke-opacity="0.12"/><line x1="64" y1="190" x2="1144" y2="190" stroke="#ffffff" stroke-opacity="0.12"/><line x1="64" y1="135" x2="1144" y2="135" stroke="#ffffff" stroke-opacity="0.12"/><line x1="64" y1="80" x2="1144" y2="80" stroke="#ffffff" stroke-opacity="0.12"/>
   </g>
   <g clip-path="url(#plot)">
-    <path d="M 64.0 288.0 L 107.2 235.6 L 150.4 278.5 L 193.6 169.0 L 236.8 88.0 L 280.0 202.3 L 323.2 288.0 L 366.4 283.2 L 409.6 249.9 L 452.8 197.5 L 496.0 240.4 L 539.2 221.3 L 582.4 269.0 L 625.6 140.4 L 668.8 235.6 L 712.0 221.3 L 755.2 235.6 L 798.4 259.4 L 841.6 288.0 L 884.8 259.4 L 928.0 188.0 L 971.2 288.0 L 1014.4 202.3 L 1057.6 240.4 L 1100.8 254.7 L 1144.0 278.5 L 1144.0 300.0 L 64.0 300.0 Z" fill="url(#fill)">
+    <path d="M 64.0 288.0 L 107.2 238.0 L 150.4 278.9 L 193.6 156.2 L 236.8 88.0 L 280.0 233.5 L 323.2 288.0 L 366.4 283.5 L 409.6 219.8 L 452.8 233.5 L 496.0 233.5 L 539.2 215.3 L 582.4 288.0 L 625.6 147.1 L 668.8 201.6 L 712.0 260.7 L 755.2 210.7 L 798.4 288.0 L 841.6 288.0 L 884.8 219.8 L 928.0 233.5 L 971.2 288.0 L 1014.4 206.2 L 1057.6 242.5 L 1100.8 256.2 L 1144.0 260.7 L 1144.0 300.0 L 64.0 300.0 Z" fill="url(#fill)">
       <animate attributeName="opacity" values="0.35;0.85;0.45" dur="4.2s" repeatCount="indefinite"/>
     </path>
     <use href="#actLine" fill="none" stroke="#f5c16c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
